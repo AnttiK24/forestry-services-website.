@@ -1,0 +1,1050 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    color: #0f4d2a;
+    background-color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+}
+
+/*-------------------- header ----------------*/
+
+.top_bar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    height: 90px;
+    background-color: #ffffff; 
+    color: #0f4d2a;
+    position: sticky;
+    top: 0;
+    z-index: 99999;
+    padding: 10px 40px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+
+
+.title {
+    text-decoration: none;
+    color:#0f4d2a;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.top_bar img {
+    width: 120px;
+    height: auto;
+}
+
+/*-------------------- Nvigation  ----------------*/
+
+.navigation {
+    display: flex;
+    gap: 20px; 
+}
+
+.hamburger-btn {
+    display: none;
+}
+
+.navigation a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #0f4d2a;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #355323;
+}
+
+/*-------------------- background BOX ----------------*/
+
+.background_box {
+    background-image: var(--banner-img,url(../img/tim-umphreys-ScIFmgwgLDk-unsplash.jpg));
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    display: flex;
+    justify-content:flex-start; 
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.background_box div {
+    max-width: 800px; 
+    width: 100%;
+    padding: 40px;
+    border-radius: 0px 250px 250px 0px; 
+    background-color: #598a5ed2;
+    color: #ffffff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+
+
+    
+}
+
+
+
+.background_box h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.background_box h3 {
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+
+/*-------------------- BOx2 ----------------*/
+
+
+.box2 {
+    background-color: #0f4d2a;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    padding: 120px 10%; 
+    box-sizing: border-box;
+}
+
+.mobile_request {
+    display: none;
+}
+
+.box2-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.box2-content div {
+    flex: 1; 
+    
+}
+
+.box2-content img {
+    flex: 1; 
+    max-width: 600px;
+
+    width: 100%;
+    height: auto; 
+    border-radius: 8px;
+    object-fit: cover;
+
+    filter: brightness(0.85);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4); 
+    
+}
+
+.box2-content-text h1 {
+    font-size: 2.6rem;       
+    line-height: 1.3;        
+    letter-spacing: 1px;     
+    margin-bottom: 25px;
+
+}
+
+.box2-content-text p {
+    font-size: 1.25rem;      
+    line-height: 1.7;        
+    font-weight: 400;        
+    margin-bottom: 20px;
+
+}
+
+/*-------------------- contact form ----------------*/
+
+.contact-form {
+    flex: 1;
+    width: 100%;
+    max-width: 700px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #0d4324; 
+    border: 2px solid #ffffff; 
+    border-radius: 15px;       
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    border-radius: 20px; 
+}
+
+.sub-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.sub-label {
+    font-size: 11px;
+    margin-top: 4px;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+.empty-label-wrapper {
+    margin-top: 27px; 
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    color: #0f4d2a; 
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #e6e6e6;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/*-------------------- For service Cards ----------------*/
+
+.services-header {
+    background-color: #598A5E; 
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.services-header h2 {
+    font-size: 2.5rem;
+    letter-spacing: 4px;
+    margin: 0 0 15px 0;
+    font-weight: 400; 
+}
+
+.services-header p {
+    font-size: 1.1rem;
+    font-style: italic;
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px;
+    padding: 80px 10%;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+
+.service-card {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(15, 77, 42, 0.20);
+    border-radius: 40px;
+    padding: 40px 30px;
+    max-width: 300px;
+
+    height: 100%; 
+    box-sizing: border-box;
+
+}
+
+
+.service-card img {
+    width: 100%;
+    height: auto;   
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+
+.service-card h3 {
+    font-size: 1.2rem;
+    color: #0f4d2a;
+    letter-spacing: 2px;
+    margin: 0 0 35px 0;
+    font-weight: bold;
+}
+
+
+.service-card p {
+    font-size: 1.1rem;
+    color: #0f4d2a;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0 0 45px 0;
+}
+
+.service-card a {
+    margin-top: auto;
+    font-size: 0.95rem;
+    color: #0f4d2a;
+    font-style: italic;
+    text-decoration: none;     
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+
+}
+
+/*-------------------- Foooter content ----------------*/
+
+
+.footer-cta {
+    background-image: linear-gradient(rgba(15, 77, 42, 0.85), rgba(15, 77, 42, 0.85)), url(../img/kristians-greckis-Xa5B4AlBJls-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px 20px;
+    color: #ffffff;
+}
+
+.footer-cta h2 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 0 25px 0;
+    font-weight: 600;
+}
+
+
+.cta-btn {
+    display: inline-block;
+    padding: 14px 40px;
+    background-color: #ffffff;
+    color: #0f4d2a;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.cta-btn:hover {
+    background-color: #e6e6e6;
+}
+
+.footer-content {
+    background-color: #fdfbf2; 
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px;
+    box-sizing: border-box;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    color: #0f4d2a;
+}
+
+.footer-column h3 {
+    font-size: 1.3rem;
+    margin: 0 0 20px 0;
+    font-weight: 600;
+}
+
+.footer-column p {
+    font-size: 1rem;
+    margin: 0 0 10px 0;
+    font-weight: 400;
+}
+
+
+.footer-link {
+    color: #0f4d2a;
+    text-decoration: underline;
+    font-weight: 400;
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+.privacy-link {
+    margin-top: auto; 
+    padding-top: 40px;
+}
+
+
+.footer-logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.footer-logo-wrapper img {
+    width: 70px;
+    height: auto;
+}
+
+.footer-logo-text {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #0f4d2a;
+}
+
+
+/*-------------------- services site styling  ----------------*/
+
+
+
+
+.text_with_background {
+    background-image: 
+        linear-gradient(#0f4d2a3f, #062212e7), 
+        var(--banner-img, url('../img/tim-umphreys-ScIFmgwgLDk-unsplash.jpg'));
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    display: flex;
+    padding: 0px;
+    box-sizing: border-box;
+    flex-direction: column; 
+    justify-content: flex-end;
+    align-items: flex-start; 
+    padding: 0 10%; 
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    
+}
+
+.text_with_background div {
+    margin-bottom: 5%;
+}
+
+.text_with_background a{
+    margin-bottom: 5%;
+    text-decoration: none;
+    color: white;
+
+
+}
+
+.text_with_background h3 {
+    font-size: 4rem; /* Kasvattaa kokoa suhteessa perustekstiin */
+    font-weight: bold;  /* Tekee nuolesta hieman paksumman */
+    vertical-align: middle; /* Keskittää nuolen kauniisti tekstin linjaan */
+}
+
+.box3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: center;
+}
+
+.box3-setting {
+    border: 2px solid;
+    border-radius: 15px;
+    background-color: #0d4324;
+    margin: 5%;
+    justify-content: center;
+    align-items: center; /* LISÄTTY: Keskittää lapsielementit (teksti & kuva) pystysuunnassa */
+    display: flex;
+    text-align: center;
+    color: white;
+    font-size: 1.2rem;
+} 
+
+.box3 img {
+    flex: 1;
+    width: 100%;
+    max-width: 450px;
+    max-height: 500px;
+    margin: 5%; 
+    
+    /* 3. Pyöristys puree nyt suoraan kuvaan */
+    border-radius: 10px;
+    
+
+    filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.641));
+
+}
+
+/* MUOKATTU TÄMÄ OSIO: */
+.box3-text {
+    flex: 1;
+    display: flex;             /* Otetaan flex käyttöön tekstilaatikossa */
+    flex-direction: column;    /* Pakotetaan h1 ja p allekkain */
+    justify-content: center;   /* Keskittää sisällön pystysuunnassa */
+    align-items: center;       /* Keskittää sisällön vaakasuunnassa */
+    height: 100%;              /* Ottaa kaiken korkeuden käyttöön keskitystä varten */
+}
+
+.box3-text h1 {
+    padding: 5%;
+}
+
+.box3-text p {
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+
+
+/*-----------------individual services styling-------------------*/
+
+
+.service-banner {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Vasta tekstit sisunnetään 10% sivuista, jolloin ne asettuvat kuten kuvassasi */
+.service-text {
+    padding: 40px 10% 50px 10%;
+}
+
+.service-text h1, .service-text h2 {
+    color: #0f4d2a;
+}
+
+.service-text ul {
+    padding-left: 20px;
+}
+
+/* Lista, jossa on vihreät väkäset */
+.checkmark-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 40px;
+}
+
+.checkmark-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    color: #333333;
+}
+
+/* Luodaan vihreä checkmark-väkänen ilman kuvatiedostoa */
+.checkmark-list li::before {
+    content: "✓";
+    color: #28a745; /* Kirkkaampi vihreä väkäselle, kuten kuvassasi */
+    font-weight: 900;
+    font-size: 1.4rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+/* Väli- ja infotekstit */
+.info-text {
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 40px;
+}
+
+.cta-text {
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+/* Yhteystieto-osio */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Väli puhelinnumeron ja sähköpostin välille */
+    margin-top: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Väli ikonin ja tekstin välille */
+}
+
+/* Ikonit (puhelin ja kirjekuori) */
+.contact-item .icon {
+    font-size: 2rem; /* Iso ja selkeä ikoni kuten kuvassa */
+    background-color: #f0f4f1; /* Kevyt vihreä taustaympyrä ikoneille */
+    border: 2px solid #0f4d2a; /* Vihreä rinki */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Yhteystietojen linkit (puhelin ja sähköposti) */
+.contact-item a {
+    font-size: 1.2rem;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+    color: #0f4d2a; /* Muuttuu vihreäksi kun hiiren vie päälle */
+}
+
+/*---------------Tietoa meistä ----------------*/
+
+.center_with_background {
+    background-image: 
+        linear-gradient(#0f4d2a3f, #062212e7), 
+        var(--banner-img, url('../img/tim-umphreys-ScIFmgwgLDk-unsplash.jpg'));
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    display: flex;
+    padding: 0px;
+    box-sizing: border-box;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center; 
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    
+}
+
+.center_with_background h1 {
+
+
+    font-size: 4rem;
+}
+
+.arvotiimi-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px; /* Väli laatikoiden välillä (korkeus, leveys) */
+    height: auto;
+    width: 100%;
+    margin: 0 auto; /* Keskittää elementin sivulla */
+    padding: 40px 20px;
+    background-color: #5b835f; /* Vihreä taustaväri kuvan mukaan */
+    color: #ffffff; /* Valkoinen teksti */
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+/* Yksittäinen tekstilaatikko */
+.arvotiimi-card {
+    text-align: center;
+    padding: 5%;
+}
+
+/* Otsikot (LUOTETTAVUUS, jne.) */
+.arvotiimi-card h2 {
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Leipätekstit */
+.arvotiimi-card p {
+    font-size: 1.5rem;
+    line-height: 2;
+    
+    
+}
+
+/*------------ contanct us -------------*/
+
+.yhteystiedot-lohko {
+    
+    width: 100%;
+    margin: 0 auto;
+    font-family: sans-serif;
+    background-color: #ffffff; /* Alaosan valkoinen tausta */
+    box-sizing: border-box;
+}
+
+/* Vihreä yläbanneri */
+.yt-banneri {
+    background-color: #5b835f;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.yt-banneri h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 0 0 15px 0;
+}
+
+.yt-banneri p {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Alempi osio (Yhteystiedot) */
+.yt-sisalto {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Kaksi saraketta rinnakkain */
+    gap: 40px;
+    padding: 80px;
+    color: #213a24; /* Tummanvihreä/mustahko teksti tiedoille */
+}
+
+/* Vasen sarake */
+.yt-vasen h3 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin: 0 0 20px 0;
+    color: #213a24;
+}
+
+.yt-vasen p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+}
+
+/* Oikea sarake (Ikonit ja tiedot) */
+.yt-oikea {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.yt-rivi {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+/* Yksinkertainen tyyli ikoneille */
+.yt-ikoni {
+    font-size: 1.8rem;
+    color: #5b835f;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border: 2px solid #5b835f;
+    border-radius: 50%;
+}
+
+.quote {
+    width: 100%;
+    background: #0d5a33;
+    padding: 70px 5%;
+    box-sizing: border-box;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.quote h2 {
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-box label {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 18px;
+    border: 3px solid white;
+    border-radius: 20px;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.input-box textarea {
+    height: 170px;
+    resize: none;
+}
+
+button {
+    margin-top: 30px;
+    width: 320px;
+    padding: 18px;
+    border: none;
+    border-radius: 40px;
+    background: white;
+    color: #0d5a33;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+
+
+@media (max-width: 950px) {
+    .top_bar {
+        flex-direction: row; 
+        justify-content: space-between;
+        height: 90px;
+        padding: 10px 30px;
+    }
+
+    
+    .hamburger-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        width: 30px;
+        height: 25px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 100000;
+    }
+
+    .hamburger-btn span {
+        width: 30px;
+        height: 3px;
+        background-color: #0f4d2a; 
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    
+    .navigation {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 90px; 
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 5px rgba(0,0,0,0.1);
+        gap: 0;
+        padding: 0;
+        max-height: 0; 
+        overflow: hidden;
+        transition: max-height 0.4s ease-in-out;
+    }
+
+    
+    .navigation.active {
+        max-height: 300px; 
+    }
+
+    .navigation a {
+        padding: 20px;
+        text-align: center;
+        border-bottom: 1px solid #f0f0f0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    
+    .hamburger-btn.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger-btn.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger-btn.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    
+    
+
+    .mobile_request {
+        display: flex;
+        border: 2px solid;
+        border-radius: 15px;
+        background-color:white;
+        border-color: transparent;
+        text-align: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: background-color 0.2s ease;
+        color: green;
+    }
+
+
+    .box2 {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .box2-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contact-form {
+        display: none;
+    }
+
+   
+
+    
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 60px 5%;
+    }
+
+    
+
+    
+
+   .footer-content {
+        grid-template-columns: 1fr; 
+        gap: 45px;
+        padding: 50px 5%;
+        text-align: center;
+    }
+
+    .footer-column {
+        align-items: center;       
+    }
+
+    .footer-logo-wrapper {
+        justify-content: center;   
+        margin-top: 20px;          
+    }
+
+    .privacy-link {
+        margin-top: 10px;
+        padding-top: 0;
+    }
+
+}
+
+
+
+
+
+@media (max-width: 650px) {
+    
+    .background_box {
+        height: auto;
+        min-height: 500px;
+    }
+
+    .background_box div {
+        border-radius: 0px; 
+        padding: 30px 20px;
+    }
+
+    .background_box h2 {
+        font-size: 1.4rem;
+    }
+
+    
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .empty-label-wrapper {
+        margin-top: 0px; 
+    }
+
+    
+    .services-header h2 {
+        font-size: 2rem;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+
+    .service-card img {
+        max-width: 320px;
+    }
+
+    .footer-cta h2 {
+        font-size: 1.3rem;
+    }
+}
