@@ -1,4 +1,6 @@
-# Forestry Services Website Template
+# Forestry Services Website Template 
+
+![Status](https://img.shields.io/badge/Status-Under%20Development-orange)
 
 A multi-page business website developed using HTML, CSS, and JavaScript.
 
