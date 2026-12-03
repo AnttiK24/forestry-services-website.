@@ -1,4 +1,4 @@
-# Forestry Services Website
+# Forestry Services Website Template
 
 A multi-page business website developed using HTML, CSS, and JavaScript.
 
